@@ -4,4 +4,24 @@
 
 [Real-time editing and relighting of homogeneous translucent materials](https://link.springer.com/article/10.1007/s00371-008-0237-9)  
 
-[survey: Practical Real-Time Strategies for Photorealistic Skin Rendering and Antialiasing](https://www.semanticscholar.org/paper/Practical-real-time-strategies-for-photorealistic-Garc%C3%ADa-P%C3%A9rez/31606dff18fa093bd4e2f1dc536310ea57727c84)
+[survey: Practical Real-Time Strategies for Photorealistic Skin Rendering and Antialiasing](https://www.semanticscholar.org/paper/Practical-real-time-strategies-for-photorealistic-Garc%C3%ADa-P%C3%A9rez/31606dff18fa093bd4e2f1dc536310ea57727c84)  
+
+TO BE READ:
+
+[Real‐time rendering of heterogeneous translucent objects with arbitrary shapes](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1467-8659.2009.01619.x)  
+
+
+[BSSRDF estimation from single images](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1467-8659.2011.01873.x)  
+
+
+[Fast and accurate spherical harmonics products](https://dl.acm.org/doi/abs/10.1145/3478513.3480563)  
+
+[Spherical piecewise constant basis functions for all-frequency precomputed radiance transfer](https://ieeexplore.ieee.org/abstract/document/4378369/)  
+
+[Accurate translucent material rendering under spherical Gaussian lights](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1467-8659.2012.03220.x)  
+
+[GenSSS: a genetic algorithm for measured subsurface scattering representation](https://link.springer.com/article/10.1007/s00371-020-01800-0)   
+
+[动态光照下的实时半透明材质编辑方法](http://www.cqvip.com/qk/97390x/200808/27954672.html)
+
+
