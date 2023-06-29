@@ -1,4 +1,5 @@
-*Methods based on Dipole*
+*Methods based on Dipole*  
+
 [Real-time homogenous translucent material editing](http://cg.cs.tsinghua.edu.cn/papers/DipoleEditting_final.pdf)  
 
 [Real-time editing and relighting of homogeneous translucent materials](https://link.springer.com/article/10.1007/s00371-008-0237-9)  
