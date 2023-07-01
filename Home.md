@@ -15,7 +15,8 @@ TO BE READ:
 outgoing radiance: radiance flux obtained by solving the diffusion equation  
 
 
-[BSSRDF estimation from single images](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1467-8659.2011.01873.x)  
+[BSSRDF estimation from single images](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1467-8659.2011.01873.x)    
+BSSRDF: dipole + guassian basis Light: front/back irradiance map (similar to translucent shadow map [TSM](http://diglib.eg.org/bitstream/handle/10.2312/EGWR.EGWR03.197-201/197-201.pdf?sequence=1&isAllowed=y))
 
 
 [Fast and accurate spherical harmonics products](https://dl.acm.org/doi/abs/10.1145/3478513.3480563)  
