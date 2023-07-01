@@ -1,6 +1,8 @@
 *Methods based on Dipole*  
 
 [Real-time homogenous translucent material editing](http://cg.cs.tsinghua.edu.cn/papers/DipoleEditting_final.pdf)  
+BSSRDF: dipole + piecewise polynomial basis R term in BSSRDF 
+Light:  precomputed the integral term with the basis
 
 [Real-time editing and relighting of homogeneous translucent materials](https://link.springer.com/article/10.1007/s00371-008-0237-9)  
 
