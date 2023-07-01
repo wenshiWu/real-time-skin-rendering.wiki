@@ -12,6 +12,7 @@ BSSRDF: compute R term in BSSRDF and PCA Light (incident irradiance): Wavelet
 TO BE READ:
 
 [Real‐time rendering of heterogeneous translucent objects with arbitrary shapes](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1467-8659.2009.01619.x)  
+outgoing radiance: radiance flux obtained by solving the diffusion equation  
 
 
 [BSSRDF estimation from single images](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1467-8659.2011.01873.x)  
