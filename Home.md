@@ -5,6 +5,7 @@ BSSRDF: dipole + piecewise polynomial basis R term in BSSRDF
 Light:  precomputed the integral term with the basis
 
 [Real-time editing and relighting of homogeneous translucent materials](https://link.springer.com/article/10.1007/s00371-008-0237-9)  
+BSSRDF: compute R term in BSSRDF and PCA Light (incident irradiance): Wavelet
 
 [survey: Practical Real-Time Strategies for Photorealistic Skin Rendering and Antialiasing](https://www.semanticscholar.org/paper/Practical-real-time-strategies-for-photorealistic-Garc%C3%ADa-P%C3%A9rez/31606dff18fa093bd4e2f1dc536310ea57727c84)  
 
