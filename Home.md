@@ -21,8 +21,8 @@ BSSRDF: dipole + guassian basis Light: front/back irradiance map (similar to tra
 [Fast and accurate spherical harmonics products](https://dl.acm.org/doi/abs/10.1145/3478513.3480563)   
 Performing SH triple and multiple products in the Fourier space
 
-[ Efficient rendering of human skin](https://www.researchgate.net/profile/David-Luebke-2/publication/220852939_Efficient_Rendering_of_Human_Skin/links/0deec5182ba75e01de000000/Efficient-Rendering-of-Human-Skin.pdf)  
-BSSRDF: dipole + Gaussian Light: TSM   
+[Efficient rendering of human skin](https://www.researchgate.net/profile/David-Luebke-2/publication/220852939_Efficient_Rendering_of_Human_Skin/links/0deec5182ba75e01de000000/Efficient-Rendering-of-Human-Skin.pdf)  
+BSSRDF: multi dipole + Gaussian Light: TSM   
 
 [GenSSS: a genetic algorithm for measured subsurface scattering representation](https://link.springer.com/article/10.1007/s00371-020-01800-0)    
 BSSRDF: SVD
@@ -30,7 +30,8 @@ BSSRDF: SVD
 TensoIR [TensoIR](https://arxiv.org/pdf/2304.12461.pdf)   
 radiance field rendering and physically-based rendering     
 
-[Faster rendering of human skin](https://diglib.eg.org/bitstream/handle/10.2312/LocalChapterEvents.CEIG.CEIG08.021-028/021-028.pdf?sequence=1&isAllowed=y)
+[Faster rendering of human skin](https://diglib.eg.org/bitstream/handle/10.2312/LocalChapterEvents.CEIG.CEIG08.021-028/021-028.pdf?sequence=1&isAllowed=y)     
+based on _Efficient rendering of human skin_ 
 
 
 
