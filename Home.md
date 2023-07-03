@@ -24,7 +24,8 @@ Performing SH triple and multiple products in the Fourier space
 [ Efficient rendering of human skin](https://www.researchgate.net/profile/David-Luebke-2/publication/220852939_Efficient_Rendering_of_Human_Skin/links/0deec5182ba75e01de000000/Efficient-Rendering-of-Human-Skin.pdf)  
 BSSRDF: dipole + Gaussian Light: TSM   
 
-[GenSSS: a genetic algorithm for measured subsurface scattering representation](https://link.springer.com/article/10.1007/s00371-020-01800-0)  
+[GenSSS: a genetic algorithm for measured subsurface scattering representation](https://link.springer.com/article/10.1007/s00371-020-01800-0)    
+BSSRDF: SVD
 
 TensoIR [TensoIR](https://arxiv.org/pdf/2304.12461.pdf)   
 radiance field rendering and physically-based rendering   
