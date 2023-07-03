@@ -31,7 +31,10 @@ TensoIR [TensoIR](https://arxiv.org/pdf/2304.12461.pdf)
 radiance field rendering and physically-based rendering     
 
 [Faster rendering of human skin](https://diglib.eg.org/bitstream/handle/10.2312/LocalChapterEvents.CEIG.CEIG08.021-028/021-028.pdf?sequence=1&isAllowed=y)     
-based on _Efficient rendering of human skin_  optimize the irradiance map
+based on _Efficient rendering of human skin_  optimize the irradiance map   
+
+[Dynamic aspects of real-time face-rendering](https://dl.acm.org/doi/abs/10.1145/1180495.1180534)   
+
 
 
 
