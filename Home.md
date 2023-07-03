@@ -19,7 +19,8 @@ outgoing radiance: radiance flux obtained by solving the diffusion equation
 BSSRDF: dipole + guassian basis Light: front/back irradiance map (similar to translucent shadow map [TSM](http://diglib.eg.org/bitstream/handle/10.2312/EGWR.EGWR03.197-201/197-201.pdf?sequence=1&isAllowed=y), Translucent Shadow Map contains irradiance, depth, and surface normal)
 
 
-[Fast and accurate spherical harmonics products](https://dl.acm.org/doi/abs/10.1145/3478513.3480563)  
+[Fast and accurate spherical harmonics products](https://dl.acm.org/doi/abs/10.1145/3478513.3480563)   
+Performing SH triple and multiple products in the Fourier space
 
 [Spherical piecewise constant basis functions for all-frequency precomputed radiance transfer](https://ieeexplore.ieee.org/abstract/document/4378369/)  
 
