@@ -35,7 +35,7 @@ based on _Efficient rendering of human skin_  optimize the irradiance map
 
 
 [Dynamic aspects of real-time face-rendering](https://dl.acm.org/doi/abs/10.1145/1180495.1180534)   
-for animation, not for real face
+for animation, not for real face  
 
 
 
@@ -53,7 +53,12 @@ TO BE READ:
 TensoIR [TensoIR](https://arxiv.org/pdf/2304.12461.pdf)   
 TensoRF [TensoRF](https://arxiv.org/pdf/2203.09517.pdf)   
 
-[LiveHand: Real-time and Photorealistic Neural Hand Rendering](https://arxiv.org/pdf/2302.07672.pdf)
+[LiveHand: Real-time and Photorealistic Neural Hand Rendering](https://arxiv.org/pdf/2302.07672.pdf)   
+
+
+[Fabricating spatially-varying subsurface scattering (https://dl.acm.org/doi/abs/10.1145/1833349.1778799)    
+
+[Real‐time rendering of heterogeneous translucent objects with arbitrary shapes](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1467-8659.2009.01619.x)
 
 
 
