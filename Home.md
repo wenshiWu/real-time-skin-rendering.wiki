@@ -1,4 +1,4 @@
-*Methods based on Dipole*  
+
 
 [Real-time homogenous translucent material editing](http://cg.cs.tsinghua.edu.cn/papers/DipoleEditting_final.pdf)  
 BSSRDF: dipole + piecewise polynomial basis R term in BSSRDF 
