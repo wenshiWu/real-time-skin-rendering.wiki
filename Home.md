@@ -57,7 +57,7 @@ TensoRF [TensoRF](https://arxiv.org/pdf/2203.09517.pdf)
 [LiveHand: Real-time and Photorealistic Neural Hand Rendering](https://arxiv.org/pdf/2302.07672.pdf)   
 
 
-[Fabricating spatially-varying subsurface scattering (https://dl.acm.org/doi/abs/10.1145/1833349.1778799)    
+[Fabricating spatially-varying subsurface scattering](https://dl.acm.org/doi/abs/10.1145/1833349.1778799)    
 
 
 
