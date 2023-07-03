@@ -10,6 +10,8 @@ BSSRDF: compute R term in BSSRDF and PCA Light (incident irradiance): Wavelet
 [survey: Practical Real-Time Strategies for Photorealistic Skin Rendering and Antialiasing](https://www.semanticscholar.org/paper/Practical-real-time-strategies-for-photorealistic-Garc%C3%ADa-P%C3%A9rez/31606dff18fa093bd4e2f1dc536310ea57727c84)  
 
 TO BE READ:
+***
+
 
 [Real‐time rendering of heterogeneous translucent objects with arbitrary shapes](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1467-8659.2009.01619.x)  
 outgoing radiance: radiance flux obtained by solving the diffusion equation  
@@ -28,6 +30,9 @@ Performing SH triple and multiple products in the Fourier space
 
 [GenSSS: a genetic algorithm for measured subsurface scattering representation](https://link.springer.com/article/10.1007/s00371-020-01800-0)   
 
-[动态光照下的实时半透明材质编辑方法](http://www.cqvip.com/qk/97390x/200808/27954672.html)
+[动态光照下的实时半透明材质编辑方法](http://www.cqvip.com/qk/97390x/200808/27954672.html)  
+
+TensoIR [TensoIR](https://arxiv.org/pdf/2304.12461.pdf)   
+TensoRF [TensoRF](https://arxiv.org/pdf/2203.09517.pdf)
 
 
