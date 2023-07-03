@@ -58,7 +58,7 @@ TensoRF [TensoRF](https://arxiv.org/pdf/2203.09517.pdf)
 
 [Fabricating spatially-varying subsurface scattering (https://dl.acm.org/doi/abs/10.1145/1833349.1778799)    
 
-[Real‐time rendering of heterogeneous translucent objects with arbitrary shapes](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1467-8659.2009.01619.x)
+
 
 
 
