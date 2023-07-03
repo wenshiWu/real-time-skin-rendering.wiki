@@ -9,12 +9,6 @@ BSSRDF: compute R term in BSSRDF and PCA Light (incident irradiance): Wavelet
 
 [survey: Practical Real-Time Strategies for Photorealistic Skin Rendering and Antialiasing](https://www.semanticscholar.org/paper/Practical-real-time-strategies-for-photorealistic-Garc%C3%ADa-P%C3%A9rez/31606dff18fa093bd4e2f1dc536310ea57727c84)   
 
-[ Efficient rendering of human skin](https://www.researchgate.net/profile/David-Luebke-2/publication/220852939_Efficient_Rendering_of_Human_Skin/links/0deec5182ba75e01de000000/Efficient-Rendering-of-Human-Skin.pdf)  
-BSSRDF: dipole + Gaussian
-
-TO BE READ:
-***
-
 
 [Real‐time rendering of heterogeneous translucent objects with arbitrary shapes](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1467-8659.2009.01619.x)  
 outgoing radiance: radiance flux obtained by solving the diffusion equation  
@@ -26,6 +20,13 @@ BSSRDF: dipole + guassian basis Light: front/back irradiance map (similar to tra
 
 [Fast and accurate spherical harmonics products](https://dl.acm.org/doi/abs/10.1145/3478513.3480563)   
 Performing SH triple and multiple products in the Fourier space
+
+[ Efficient rendering of human skin](https://www.researchgate.net/profile/David-Luebke-2/publication/220852939_Efficient_Rendering_of_Human_Skin/links/0deec5182ba75e01de000000/Efficient-Rendering-of-Human-Skin.pdf)  
+BSSRDF: dipole + Gaussian Light: TSM
+
+TO BE READ:
+***
+
 
 [Spherical piecewise constant basis functions for all-frequency precomputed radiance transfer](https://ieeexplore.ieee.org/abstract/document/4378369/)  
 
