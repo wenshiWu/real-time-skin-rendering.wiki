@@ -51,7 +51,11 @@ TO BE READ:
 [动态光照下的实时半透明材质编辑方法](http://www.cqvip.com/qk/97390x/200808/27954672.html)  
 
 TensoIR [TensoIR](https://arxiv.org/pdf/2304.12461.pdf)   
-TensoRF [TensoRF](https://arxiv.org/pdf/2203.09517.pdf)
+TensoRF [TensoRF](https://arxiv.org/pdf/2203.09517.pdf)   
+
+[LiveHand: Real-time and Photorealistic Neural Hand Rendering](https://arxiv.org/pdf/2302.07672.pdf)
+
+
 
 
 
