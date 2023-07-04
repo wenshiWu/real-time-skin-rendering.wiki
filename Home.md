@@ -38,7 +38,10 @@ based on _Efficient rendering of human skin_  optimize the irradiance map
 for animation, not for real face    
 
 [Accurate translucent material rendering under spherical Gaussian lights](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1467-8659.2012.03220.x)    
-BSSRDF: Quantized-diffusion BSSRDF + Gaussian Light: SG 
+BSSRDF: Quantized-diffusion BSSRDF + Gaussian Light: SG   
+
+[NeRFactor](https://arxiv.org/pdf/2106.01970.pdf)
+
 
 
 ***
