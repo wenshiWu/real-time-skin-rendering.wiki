@@ -28,7 +28,7 @@ BSSRDF: multi dipole + Gaussian Light: TSM
 BSSRDF: SVD
 
 TensoIR [TensoIR](https://arxiv.org/pdf/2304.12461.pdf)   
-radiance field rendering and physically-based rendering     
+radiance field rendering and physically-based rendering  [code](https://github.com/Haian-Jin/TensoIR) 
 
 [Faster rendering of human skin](https://diglib.eg.org/bitstream/handle/10.2312/LocalChapterEvents.CEIG.CEIG08.021-028/021-028.pdf?sequence=1&isAllowed=y)     
 based on _Efficient rendering of human skin_  optimize the irradiance map   
